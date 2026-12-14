@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bubble Pop</string>
+    <string name="subtitle">Плавающий кружок: инверсия экрана в один тап</string>
+    <string name="status_overlay">Разрешение «Поверх других приложений»</string>
+    <string name="status_secure">Право на инверсию (WRITE_SECURE_SETTINGS)</string>
+    <string name="status_inversion">Инверсия сейчас включена</string>
+    <string name="btn_permission">1. Дать разрешение на наложение</string>
+    <string name="btn_start">2. Включить кружок</string>
+    <string name="btn_stop">Выключить кружок</string>
+    <string name="btn_adb">Скопировать ADB-команду</string>
+    <string name="btn_accessibility">Открыть настройки инверсии (вручную)</string>
+    <string name="how_it_works">Чтобы кружок сам переключал системную инверсию, один раз выдай право через ADB:\n\nadb shell pm grant com.kubick.bubblepop android.permission.WRITE_SECURE_SETTINGS\n\nКоманда копируется кнопкой выше. Выполнить можно с ПК по USB или прямо на телефоне через LADB (беспроводная отладка). Право сохраняется после перезагрузки и сбрасывается только при удалении приложения. Без него инверсию можно включать вручную в спец. возможностях.</string>
+    <string name="bubble_on">ВКЛ</string>
+    <string name="bubble_off">ВЫКЛ</string>
+    <string name="channel_name">Плавающий кружок</string>
+    <string name="notif_title">Bubble Pop активен</string>
+    <string name="notif_text">Кружок на экране. Тап — инверсия.</string>
+    <string name="action_stop">Стоп</string>
+    <string name="started">Кружок включён</string>
+    <string name="adb_copied">ADB-команда скопирована</string>
+    <string name="err_no_overlay">Сначала дай разрешение «Поверх других приложений»</string>
+    <string name="err_no_secure">Нет права на инверсию. Выдай через ADB — кнопка в приложении</string>
+    <string name="err_no_settings">Не удалось открыть настройки</string>
+</resources>
